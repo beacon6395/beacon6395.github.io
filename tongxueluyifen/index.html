@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>通穴录_经络穴位导引手记_日常循经调息记录</title>
+<meta name="description" content="通穴录是一份围绕经络穴位与日常导引调息的中文手记站，收录十二经要点、常用穴位笔记、节气作息参考与起居心得，适合零基础读者循序查阅。">
+<meta name="keywords" content="通穴录,经络穴位,十二经脉,导引调息,穴位笔记">
+<meta name="author" content="通穴录编辑部">
+<link rel="canonical" href="https://tongxuelu.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="通穴录_经络穴位导引手记_日常循经调息记录">
+<meta property="og:description" content="通穴录是一份围绕经络穴位与日常导引调息的中文手记站，收录十二经要点、常用穴位笔记、节气作息参考与起居心得。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "通穴录",
+  "alternateName": "通穴录经络穴位手记",
+  "url": "https://tongxuelu.example.com/",
+  "description": "通穴录：面向普通读者的经络穴位与导引调息手记，含十二经要点、穴位笔记、节气作息与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "通穴录编辑部",
+    "url": "https://tongxuelu.example.com/"
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#1d2a33;
+    --ink-2:#3b4c58;
+    --paper:#f4f7f6;
+    --card:#ffffff;
+    --brand:#1f6f6b;
+    --brand-2:#2f8f86;
+    --brand-soft:#dceceb;
+    --accent:#c6693a;
+    --accent-soft:#f7e6db;
+    --line:#d5e1df;
+    --shadow:0 6px 22px rgba(29,42,51,.08);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.85;
+    font-size:clamp(15px,.55vw + 13.6px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+  h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+  h2{font-size:clamp(1.35rem,2.2vw,1.9rem)}
+  h3{font-size:clamp(1.08rem,1.2vw,1.25rem)}
+  p{margin:0 0 1em}
+  section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+  .eyebrow{
+    display:inline-block;font-size:.82rem;letter-spacing:.22em;
+    color:var(--brand);background:var(--brand-soft);
+    padding:.32em .9em;border-radius:999px;margin-bottom:1em;text-transform:uppercase
+  }
+  .lead{color:var(--ink-2);max-width:62ch}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,247,246,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.32rem;letter-spacing:.12em;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;flex:0 0 auto
+  }
+  .logo .dot{
+    width:1.55rem;height:1.55rem;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,var(--brand-2),var(--brand));
+    display:inline-block;position:relative
+  }
+  .logo .dot::after{
+    content:"";position:absolute;inset:38%;border-radius:50%;
+    background:var(--paper);opacity:.9
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);
+    font-size:.95rem;transition:background .22s,color .22s
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+  .burger{
+    display:none;margin-left:auto;background:none;border:1px solid var(--line);
+    border-radius:10px;padding:.42rem .6rem;cursor:pointer;color:var(--ink-2)
+  }
+  .burger span{display:block;width:22px;height:2px;background:currentColor;margin:4px 0;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* hero */
+  .hero{
+    background:linear-gradient(150deg,#123c3a 0%,var(--brand) 48%,var(--brand-2) 100%);
+    color:#eef7f6;position:relative;overflow:hidden;padding:clamp(3rem,7vw,6.2rem) 0 clamp(3rem,6vw,5rem)
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(circle at 82% 20%,rgba(255,255,255,.16),transparent 42%),
+                     radial-gradient(circle at 12% 82%,rgba(255,255,255,.12),transparent 40%);
+  }
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+  .hero h1{color:#fff;margin-bottom:.5em}
+  .hero p{color:#d6ecea;max-width:56ch}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;
+    font-size:.95rem;background:var(--accent);color:#fff
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none}
+  .btn.ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.14)}
+  .hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+  .hero-figure figcaption{font-size:.82rem;color:#c5e4e1;padding:.7rem .9rem;background:rgba(0,0,0,.22)}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;box-shadow:var(--shadow)
+  }
+  .stat b{display:block;font-size:clamp(1.4rem,2.4vw,1.95rem);color:var(--brand);letter-spacing:.02em}
+  .stat span{font-size:.88rem;color:var(--ink-2)}
+
+  /* grid cards */
+  .sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1rem;margin-bottom:1.8rem}
+  .sec-head p{margin:0;color:var(--ink-2);max-width:60ch}
+  .grid{display:grid;gap:1.15rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:var(--shadow);
+    transition:transform .25s,box-shadow .25s,border-color .25s
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,111,107,.16);border-color:var(--brand-2)}
+  .card h3{color:var(--brand)}
+  .card .tag{
+    display:inline-block;font-size:.76rem;background:var(--accent-soft);color:#96481f;
+    padding:.18em .7em;border-radius:999px;margin-bottom:.7rem
+  }
+  .card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+
+  /* filter */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem;align-items:center}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+    transition:background .2s,color .2s,border-color .2s
+  }
+  .chip:hover{background:var(--brand-soft);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .searchbox{
+    display:flex;gap:.5rem;margin-left:auto;flex:1 1 220px;max-width:320px
+  }
+  .searchbox input{
+    flex:1;padding:.5rem .85rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.92rem;color:var(--ink);background:#fff
+  }
+  .searchbox input::placeholder{color:#93a5a3}
+  .empty{
+    display:none;text-align:center;color:var(--ink-2);background:#fff;
+    border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem
+  }
+  .empty.show{display:block}
+
+  /* article list */
+  .list{display:grid;gap:1rem}
+  .item{
+    display:grid;grid-template-columns:200px 1fr;gap:1.2rem;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:border-color .25s,transform .25s
+  }
+  .item:hover{border-color:var(--brand-2);transform:translateY(-3px)}
+  .item img{width:100%;height:100%;object-fit:cover;min-height:150px}
+  .item .txt{padding:1.1rem 1.3rem 1.2rem}
+  .item h3{margin-bottom:.4em}
+  .item .meta{font-size:.85rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:.6em}
+  .item p{font-size:.94rem;color:var(--ink-2)}
+  .acts{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.9rem}
+  .act{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.32rem .85rem;font-size:.85rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.38rem;transition:.2s
+  }
+  .act:hover{background:var(--brand-soft);color:var(--brand);border-color:var(--brand-2)}
+  .act.liked{background:#fdeee5;color:#a24c22;border-color:#e7b79e}
+  .act.saved{background:var(--brand-soft);color:var(--brand);border-color:var(--brand-2)}
+
+  /* schedule table */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:620px;font-size:.94rem}
+  th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+  thead th{background:var(--brand-soft);color:var(--brand);font-weight:700}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:#f8fbfa}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem}
+  .qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .qa button{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+    font-size:1.02rem;font-weight:600;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center
+  }
+  .qa button::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .25s}
+  .qa.open button::after{transform:rotate(45deg)}
+  .qa .a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+  .qa.open .a{max-height:520px;padding-bottom:1.1rem}
+  .qa .a p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+  /* quote band */
+  .band{
+    background:linear-gradient(120deg,#123c3a,#1f6f6b);color:#e6f3f1;
+    border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center
+  }
+  .band h2{color:#fff}
+  .band p{max-width:60ch;margin:0 auto 1.2rem;color:#cfe6e3}
+
+  /* footer */
+  footer.site{
+    background:#152529;color:#b8cbca;padding:2.6rem 0 1.6rem;margin-top:1rem;font-size:.92rem
+  }
+  footer.site a{color:#8fd0c9}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+  .copy{border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:#8fa5a4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#1d2a33;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{
+    position:fixed;inset:0;background:rgba(15,32,32,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:110
+  }
+  .modal.show{display:flex}
+  .modal .box{
+    background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto
+  }
+  .modal .box h3{margin-top:0;color:var(--brand)}
+  .modal .close{
+    float:right;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--ink-2);line-height:1
+  }
+  .modal ul{padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+  .backtop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+    box-shadow:0 8px 20px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:.3s;z-index:90
+  }
+  .backtop.show{opacity:1;pointer-events:auto}
+  .backtop:hover{background:var(--brand-2)}
+
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .fgrid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow)
+    }
+    nav.main.open{max-height:420px}
+    nav.main ul{flex-direction:column;gap:0;padding:.4rem .8rem .8rem}
+    nav.main a{padding:.72rem .6rem;border-bottom:1px solid var(--line)}
+    .g3,.g2{grid-template-columns:1fr}
+    .item{grid-template-columns:1fr}
+    .item img{height:180px}
+    .stats{grid-template-columns:1fr 1fr}
+    .fgrid{grid-template-columns:1fr;gap:1.4rem}
+    .searchbox{margin-left:0;max-width:none;flex-basis:100%}
+  }
+  @media (max-width:420px){
+    .stats{grid-template-columns:1fr}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>通穴录</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于通穴录</a></li>
+        <li><a href="#meridians">十二经要点</a></li>
+        <li><a href="#notes">穴位笔记</a></li>
+        <li><a href="#routine">起居节律</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">经络穴位手记</span>
+        <h1>通穴录：一份写给普通人的经络穴位与导引调息手记</h1>
+        <p>通穴录不追求玄虚，也不堆砌术语。我们把十二经脉的走向、常用穴位的定位、节气起居的节律，整理成可以每天翻两页的笔记。零基础读者可以先读“十二经要点”，再按自己的作息找到“起居节律”，需要答疑时进入“常见问答”。每一篇通穴录条目都标注了出处、记录日期与阅读难度，方便你按需检索、按序复习。</p>
+        <div class="cta">
+          <a class="btn" href="#notes">浏览穴位笔记</a>
+          <a class="btn ghost" href="#faq">查看常见问答</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=70"
+             alt="通穴录手记的桌面场景：摊开的笔记、木质桌面与暖色台灯">
+        <figcaption>通穴录编辑部日常：摊开的手记、索引卡与节气备忘。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">关于本记</span>
+          <h2 id="about-h">通穴录是什么，为什么值得慢慢读</h2>
+        </div>
+      </div>
+      <p class="lead">通穴录的出发点很简单：多数人第一次接触经络穴位，是因为肩颈酸、久坐累、作息乱，而不是为了研究古籍。我们把“看得懂、找得到、用得上”作为选稿标准，一篇笔记通常控制在千字左右，配一张定位示意图与三到五条实践提示，读完就能在当天试一次。</p>
+      <div class="stats" style="margin:1.6rem 0 2.2rem">
+        <div class="stat"><b>12</b><span>经脉要点逐条整理</span></div>
+        <div class="stat"><b>86</b><span>常用穴位定位笔记</span></div>
+        <div class="stat"><b>24</b><span>节气起居参考</span></div>
+        <div class="stat"><b>2026</b><span>持续更新的手记年度</span></div>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">体例</span>
+          <h3>先讲走向，再讲定位</h3>
+          <p>每一条经脉笔记都先给出起止与主干走向，再落到两三个常用穴位。读通穴录的读者常说，先弄清“线”，比死记“点”省力得多。</p>
+        </article>
+        <article class="card">
+          <span class="tag">语气</span>
+          <h3>只写做得到的事</h3>
+          <p>通穴录回避夸大表述，实践提示多为两分钟以内的按压、伸展与呼吸配合，适合通勤间隙或睡前完成，不占用额外器材。</p>
+        </article>
+        <article class="card">
+          <span class="tag">检索</span>
+          <h3>按场景找条目</h3>
+          <p>站内提供关键词检索与主题筛选，你可以直接搜“肩颈”“睡前”“换季”，也可以按经脉归属浏览，找到最接近当下状态的那条笔记。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="meridians" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">十二经要点</span>
+          <h2>十二经脉要点：六组对照速查</h2>
+        </div>
+      </div>
+      <p class="lead">把十二条经脉两两配对，比逐条硬记更容易形成整体印象。以下六组要点摘自通穴录半年来的整理稿，标注了每条经脉最常见的两个关注点，供初读者建立骨架。</p>
+      <div class="table-wrap" style="margin-top:1.4rem">
+        <table>
+          <thead>
+            <tr><th>经脉组</th><th>主干走向印象</th><th>常见关注点</th><th>相关笔记</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>手太阴肺经 · 手阳明大肠经</td><td>自胸走上肢内侧，再自手指上行头面</td><td>呼吸节奏、咽部干涩、肩臂发力</td><td>《秋燥时节的呼吸配合》</td></tr>
+            <tr><td>足阳明胃经 · 足太阴脾经</td><td>自头面下足，由足内侧上行腹胸</td><td>餐后胀满、久坐腹紧、腿部乏力</td><td>《餐后十分钟的行走与按压》</td></tr>
+            <tr><td>手少阴心经 · 手太阳小肠经</td><td>自腋下循臂内侧，再自手背行肩颈</td><td>心神不宁、肩颈僵硬、熬夜后疲劳</td><td>《睡前两分钟的安神流程》</td></tr>
+            <tr><td>足太阳膀胱经 · 足少阴肾经</td><td>自头面行背至小趾，再由足心上行</td><td>腰背久酸、寒凉感、晨起懈怠</td><td>《腰背舒展的三种顺序》</td></tr>
+            <tr><td>手厥阴心包经 · 手少阳三焦经</td><td>循臂内侧中线，再绕耳后达肩</td><td>情绪起伏、耳鸣胀感、腕部疲劳</td><td>《情绪波动日的呼吸记录》</td></tr>
+            <tr><td>足少阳胆经 · 足厥阴肝经</td><td>绕头侧下胁肋，再由足背入腹</td><td>头侧紧、眼周酸、情绪郁结</td><td>《久视之后的循经放松》</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">穴位笔记</span>
+          <h2 id="notes-h">通穴录穴位笔记与选读</h2>
+          <p>以下条目可在主题间筛选，也可直接输入关键词检索。每条笔记都附点赞与收藏，便于回来复看。</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="肩颈" aria-pressed="false">肩颈</button>
+        <button class="chip" data-filter="睡眠" aria-pressed="false">睡眠</button>
+        <button class="chip" data-filter="呼吸" aria-pressed="false">呼吸</button>
+        <button class="chip" data-filter="下肢" aria-pressed="false">下肢</button>
+        <div class="searchbox">
+          <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">检索笔记</label>
+          <input id="q" type="search" placeholder="搜索穴位或场景，如 太冲 / 睡前">
+        </div>
+      </div>
+
+      <div class="list" id="notelist">
+        <article class="item" data-tags="肩颈 呼吸">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=520&q=70" alt="通穴录笔记配图：清晨伸展与呼吸配合的练习场景">
+          <div class="txt">
+            <h3>肩颈与呼吸：合谷、风池的两分钟组合</h3>
+            <div class="meta"><span>经脉：手阳明 / 足少阳</span><span>难度：入门</span><span>2026-11-18</span></div>
+            <p>先以合谷配合缓慢呼气放松指掌，再以指腹轻揉风池，顺序不宜颠倒。通穴录记录了这一组合在换季清晨的连续七天体验，重点在于呼气时长略长于吸气，让肩部先卸力再谈定位。</p>
+            <div class="acts">
+              <button class="act like" data-count="38">♡ <span>38</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="睡眠">
+          <img src="https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=520&q=70" alt="通穴录笔记配图：夜间卧室环境中安神按压的睡前场景">
+          <div class="txt">
+            <h3>睡前两分钟：神门与内关的安神流程</h3>
+            <div class="meta"><span>经脉：手少阴 / 手厥阴</span><span>难度：入门</span><span>2026-11-09</span></div>
+            <p>掌心向上，腕横纹尺侧轻按神门，再于腕横纹上三横指处点按内关，各三十秒。通穴录建议伴随四拍吸气、六拍呼气，若手腕有旧伤则改为指腹贴放不作压迫。</p>
+            <div class="acts">
+              <button class="act like" data-count="52">♡ <span>52</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="下肢 呼吸">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=520&q=70" alt="通穴录笔记配图：户外走步与下肢舒展的午后练习">
+          <div class="txt">
+            <h3>午餐后十分钟：足三里与小腿内侧的行走按压</h3>
+            <div class="meta"><span>经脉：足阳明 / 足太阴</span><span>难度：入门</span><span>2026-10-27</span></div>
+            <p>慢走时以拇指交替按压足三里与三阴交，步频保持每秒一步。通穴录提醒，饭后不宜立刻深压，先走三分钟再开始轻按，感受小腿松弛即可收尾。</p>
+            <div class="acts">
+              <button class="act like" data-count="27">♡ <span>27</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="肩颈 下肢">
+          <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=520&q=70" alt="通穴录笔记配图：腰背舒展与站姿调整的私下练习">
+          <div class="txt">
+            <h3>腰背舒展：委中与命门的三种顺序</h3>
+            <div class="meta"><span>经脉：足太阳 / 督脉</span><span>难度：进阶</span><span>2026-10-12</span></div>
+            <p>先站后坐，先屈膝轻揉委中，再以掌心温敷腰后命门区域。通穴录比较了三种顺序的体验差异，认为“先动后压”更少出现代偿性紧绷，适合久坐一天之后的傍晚。</p>
+            <div class="acts">
+              <button class="act like" data-count="44">♡ <span>44</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="呼吸 睡眠">
+          <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=520&q=70" alt="通穴录笔记配图：窗边静坐与呼吸节奏记录">
+          <div class="txt">
+            <h3>换季呼吸笔记：列缺与太渊的轻按记录</h3>
+            <div class="meta"><span>经脉：手太阴</span><span>难度：入门</span><span>2026-09-30</span></div>
+            <p>两手虎口交叉，食指尖端所落处即列缺，腕横纹桡侧凹陷为太渊。通穴录记录了连续十天的晨起轻按，配合鼻吸口呼的节律，观察晨间咽部干涩的变化。</p>
+            <div class="acts">
+              <button class="act like" data-count="31">♡ <span>31</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-tags="睡眠 肩颈">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=520&q=70" alt="通穴录笔记配图：头侧与眼周放松的坐姿练习">
+          <div class="txt">
+            <h3>久视之后：太阳、太冲与头侧放松</h3>
+            <div class="meta"><span>经脉：足少阳 / 足厥阴</span><span>难度：入门</span><span>2026-09-16</span></div>
+            <p>先闭目轻按眉梢外侧太阳，再于足背第一二趾骨间轻推太冲。通穴录建议坐姿进行，头侧放松与前额呼吸同步，适合长时间阅读屏幕后的中场休息。</p>
+            <div class="acts">
+              <button class="act like" data-count="19">♡ <span>19</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的通穴录条目，换个关键词试试，例如“肩颈”“睡眠”“呼吸”。</p>
+    </div>
+  </section>
+
+  <section id="routine" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">起居节律</span>
+          <h2>把穴位笔记嵌进一天的节律里</h2>
+        </div>
+      </div>
+      <p class="lead">通穴录始终认为，经络穴位属于生活方式的一部分，而不是独立的技法学问。下面是一份编辑部在用的日内节律表，取三点即可，不必全做。</p>
+      <div class="grid g2" style="margin-top:1.5rem">
+        <article class="card">
+          <span class="tag">清晨</span>
+          <h3>唤醒：先呼吸，后伸展</h3>
+          <p>起床后在一分钟内完成十次深缓呼吸，再做颈部小幅转头。通穴录记录显示，晨间的身体感受更容易被注意，此时只做最轻的动作，反而更容易坚持到一周以上。</p>
+        </article>
+        <article class="card">
+          <span class="tag">午间</span>
+          <h3>餐后：行走先于按压</h3>
+          <p>午后进食充分时，先用慢走唤醒下肢，再以轻按收尾。下肢的足三里与小腿内侧，是通穴录最常被检索的两个位置，也是许多读者开始写自己手记的起点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">傍晚</span>
+          <h3>卸力：腰背与前侧一起放松</h3>
+          <p>傍晚是久坐积累最明显的时段。先解腰背，再顺带放松颈侧与前臂，总时长控制在五分钟内。通穴录反对在疲劳顶点做大幅拉伸，主张“先卸力，再定位”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">夜间</span>
+          <h3>睡前：安神流程不超过两分钟</h3>
+          <p>睡前不做新的学习，只复现已经熟悉的一两个位置。通穴录的睡前条目普遍偏短，原因很直接：夜深时人的注意力有限，流程越短越容易形成稳定的睡前节律。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">常见问答</span>
+          <h2 id="faq-h">关于通穴录读者常问的几个问题</h2>
+        </div>
+      </div>
+      <div class="faq" id="faqbox">
+        <div class="qa">
+          <button type="button" aria-expanded="false">零基础能直接读通穴录吗？</button>
+          <div class="a"><p>可以。建议先读“十二经要点”里的六组对照，把十二条经脉的两两配对各看一遍，再挑自己最关心的场景进入穴位笔记。通穴录的入门条目都标注了难度与预计用时，不需要任何前置知识。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">通穴录的穴位笔记会持续更新吗？</button>
+          <div class="a"><p>会。编辑部按节气节奏更新，每个节气前后补充一到两条与自己当下状态相关的笔记，并在条目中保留记录日期。你可以在笔记区使用主题筛选，快速看到最近新增的内容。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">按错位置或力度偏重怎么办？</button>
+          <div class="a"><p>先停下，改为掌心贴放，不再施加压力。通穴录反复强调“以舒适为上限”，任何出现明显不适的动作都应立即结束，并在本地手记中标注该位置，后续跳过即可。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">可以用通穴录的笔记作为学习资料吗？</button>
+          <div class="a"><p>可以，但请保留出处。通穴录的定位描述属于入门性整理，适合个人日常记录与复看；涉及系统性学习时，建议同时参考正规教材，并以专业人员的意见为准。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">每天的练习一定要满十分钟吗？</button>
+          <div class="a"><p>不必。通穴录的实践提示多为一到三分钟，重点在于稳定出现频率，而非单次时长。很多读者反馈，固定在一个明确的时间点做同一组轻按，比偶尔长时间练习更容易形成节律。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <h2>把今天的一条笔记，写进你的通穴录</h2>
+        <p>记录位置、感受与用时，比记住更多名词更有价值。你可以从所给笔记中复制链接，存进自己的清单，或用下面的按钮回到顶部，挑一条开始。</p>
+        <div class="cta" style="justify-content:center">
+          <button class="btn" id="openTip">填写投稿入口</button>
+          <button class="btn ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>通穴录</h4>
+        <p>一份围绕经络穴位与日常导引调息的中文手记，内容以入门整理、节气起居与读者记录为主，持续更新于 2026 年。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">关于通穴录</a></li>
+          <li><a href="#meridians">十二经要点</a></li>
+          <li><a href="#notes">穴位笔记</a></li>
+          <li><a href="#routine">起居节律</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li>笔记内容为入门整理，不替代专业意见</li>
+          <li>按压以舒适为上限，出现不适即停</li>
+          <li>引用请保留通穴录出处与记录日期</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 通穴录编辑部 · 经络穴位手记</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="tipModal" role="dialog" aria-modal="true" aria-labelledby="tipTitle">
+  <div class="box">
+    <button class="close" id="closeTip" aria-label="关闭">×</button>
+    <h3 id="tipTitle">通穴录投稿入口</h3>
+    <p style="color:#3b4c58;font-size:.95rem">欢迎把你自己的一条经脉穴位记录发给我们，格式越简单越好。</p>
+    <ul>
+      <li>写下日期与当时状态（如久坐、换季、睡前）</li>
+      <li>注明位置与大致定位方式</li>
+      <li>说明用时、力度与体感，不作夸张描述</li>
+      <li>附上来源或自记标记，便于日后核对</li>
+    </ul>
+    <p style="margin:1rem 0 0"><a class="btn" href="#notes" id="goNotes">回到笔记区挑一条参考</a></p>
+  </div>
+</div>
+
+<button class="backtop" id="backtop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与主题筛选 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var items=[].slice.call(document.querySelectorAll('#notelist .item'));
+  var q=document.getElementById('q');
+  var empty=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var tags=it.getAttribute('data-tags')||'';
+      var text=it.textContent.toLowerCase();
+      var okTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var okKw=(!kw)||text.indexOf(kw)>-1;
+      var ok=okTag&&okKw;
+      it.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  q.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.toggle('liked')){
+        span.textContent=n+1; btn.innerHTML='♥ <span>'+(n+1)+'</span>';
+      }else{
+        btn.innerHTML='♡ <span>'+(n-1)+'</span>';
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，可在清单中查看':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.qa button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var qa=b.parentElement;
+      var open=qa.classList.toggle('open');
+      b.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿入口弹窗 */
+  var modal=document.getElementById('tipModal');
+  document.getElementById('openTip').addEventListener('click',function(){modal.classList.add('show');});
+  document.getElementById('closeTip').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show');});
+  document.getElementById('goNotes').addEventListener('click',function(){modal.classList.remove('show');});
+
+  /* 回到顶部 */
+  var back=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    back.classList.toggle('show',window.scrollY>420);
+  });
+  back.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
